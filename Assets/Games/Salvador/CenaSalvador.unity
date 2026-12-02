@@ -2263,15 +2263,15 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 197313722}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.70195097, y: 0.085234225, z: 0.08523436, w: 0.70195097}
-  m_LocalPosition: {x: -0.00429, y: 0.00363, z: 0.00545}
+  m_LocalRotation: {x: -0.13232619, y: 0.6946148, z: 0.6946149, w: -0.13232641}
+  m_LocalPosition: {x: -0.00413, y: 0.00323, z: 0.00545}
   m_LocalScale: {x: 0.0009151999, y: 0.0009151001, z: 0.0009151}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1723121376}
   - {fileID: 334570616}
   m_Father: {fileID: 1318660618}
-  m_LocalEulerAnglesHint: {x: 103.84601, y: -90, z: -90}
+  m_LocalEulerAnglesHint: {x: 291.572, y: -90, z: -90}
 --- !u!114 &197313724
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3247,15 +3247,15 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 233484669}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.7022656, y: -0.082600884, z: -0.08260081, w: 0.70226574}
-  m_LocalPosition: {x: 0.01011, y: 0.00206, z: 0.00545}
+  m_LocalRotation: {x: -0.11935056, y: -0.69696176, z: -0.69696164, w: -0.11934948}
+  m_LocalPosition: {x: 0.00921, y: 0.0024, z: 0.00545}
   m_LocalScale: {x: 0.0009151999, y: 0.0009151001, z: 0.0009151}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 625522145}
   - {fileID: 1189906161}
   m_Father: {fileID: 1318660618}
-  m_LocalEulerAnglesHint: {x: 76.583, y: -90, z: -90}
+  m_LocalEulerAnglesHint: {x: -109.435, y: -90, z: -90}
 --- !u!212 &233484671
 SpriteRenderer:
   serializedVersion: 3
@@ -3307,7 +3307,7 @@ SpriteRenderer:
   m_MaskInteraction: 0
   m_Sprite: {fileID: 0}
   m_Color: {r: 0, g: 0, b: 0, a: 1}
-  m_FlipX: 0
+  m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
   m_Size: {x: 3.71, y: 3.73}
@@ -3335,7 +3335,19 @@ MonoBehaviour:
   OnItemCorreto:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1189906160}
+      - m_Target: {fileID: 1189906162}
+        m_TargetAssemblyTypeName: UnityEngine.SpriteRenderer, UnityEngine
+        m_MethodName: set_sprite
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 6058156688994833794, guid: 517ddf15b3d22f34493f3ba378e90e2b, type: 3}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1750921592}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
         m_Mode: 6
@@ -3345,7 +3357,7 @@ MonoBehaviour:
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
-          m_BoolArgument: 0
+          m_BoolArgument: 1
         m_CallState: 2
   itemAtual: {fileID: 0}
 --- !u!1 &238928820 stripped
@@ -16132,15 +16144,15 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1197610268}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.70667887, y: 0.024597032, z: 0.024597127, w: 0.70667887}
-  m_LocalPosition: {x: 0.0027, y: 0.00372, z: 0.00545}
+  m_LocalRotation: {x: -0.025894204, y: 0.70663255, z: 0.70663244, w: -0.02589408}
+  m_LocalPosition: {x: 0.00273, y: 0.00337, z: 0.00545}
   m_LocalScale: {x: 0.0009151999, y: 0.0009151001, z: 0.0009151}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1398516476}
   - {fileID: 16987941}
   m_Father: {fileID: 1318660618}
-  m_LocalEulerAnglesHint: {x: 93.987, y: -90, z: -90}
+  m_LocalEulerAnglesHint: {x: 274.197, y: -90, z: -90}
 --- !u!114 &1197610270
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17286,7 +17298,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1285708144
 Transform:
   m_ObjectHideFlags: 0
@@ -26237,15 +26249,15 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1881376787}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.70195097, y: 0.085234225, z: 0.08523436, w: 0.70195097}
-  m_LocalPosition: {x: -0.01073, y: 0.00204, z: 0.00545}
+  m_LocalRotation: {x: -0.21459338, y: 0.6737579, z: 0.6737579, w: -0.21459337}
+  m_LocalPosition: {x: -0.01051, y: 0.00174, z: 0.00545}
   m_LocalScale: {x: 0.0009151999, y: 0.0009151001, z: 0.0009151}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 206982509}
   - {fileID: 1552725231}
   m_Father: {fileID: 1318660618}
-  m_LocalEulerAnglesHint: {x: 103.84601, y: -90, z: -90}
+  m_LocalEulerAnglesHint: {x: 305.33398, y: -90, z: -90}
 --- !u!114 &1881376789
 MonoBehaviour:
   m_ObjectHideFlags: 0
