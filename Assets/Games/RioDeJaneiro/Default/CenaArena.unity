@@ -13441,11 +13441,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: -2597294675816794026, guid: 50b8115680a58ff408b45beee65999ff, type: 3}
   m_PrefabInstance: {fileID: 1382961876}
   m_PrefabAsset: {fileID: 0}
---- !u!137 &1382961883 stripped
-SkinnedMeshRenderer:
-  m_CorrespondingSourceObject: {fileID: 3271934358465207704, guid: 50b8115680a58ff408b45beee65999ff, type: 3}
-  m_PrefabInstance: {fileID: 1382961876}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1382961884 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7762367538857732628, guid: 50b8115680a58ff408b45beee65999ff, type: 3}
@@ -13473,7 +13468,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a7b129af3d855e64da1e0e1ea66a5fe2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::URPUnlitTextureSwitcher
-  targetRenderer: {fileID: 1382961883}
+  targetRenderer: {fileID: 0}
   materialIndex: 0
   textures:
   - {fileID: 2800000, guid: 1b5f6c537e2eedf47b4a85f07338ee47, type: 3}
@@ -13490,12 +13485,12 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1382961882}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bc954086306896e4fba6fc4531c4df4f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CrowdBlendShapeAnimator
-  targetRenderer: {fileID: 1382961883}
+  targetRenderer: {fileID: 0}
   blendShapeNames:
   - 01 Up
   - 02 Up
@@ -13580,7 +13575,7 @@ LODGroup:
   - screenRelativeHeight: 0.02
     fadeTransitionWidth: 0
     renderers:
-    - renderer: {fileID: 1382961883}
+    - renderer: {fileID: 0}
   m_Enabled: 1
   m_GlobalIlluminationLOD: 0
 --- !u!114 &1382961897
